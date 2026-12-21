@@ -47,7 +47,7 @@ Sora (títulos) · Inter (texto) · JetBrains Mono (código) · Noto Sans JP (ja
 
 ## Documentação
 
-https://yukas-br.github.io/yukas-ds/
+https://yukas-br.github.io/yukas-desu/
 
 ## Licença
 

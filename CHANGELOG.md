@@ -1,3 +1,15 @@
+# [0.2.0](https://github.com/yukas-br/yukas-desu/compare/v0.1.0...v0.2.0) (2026-12-21)
+
+
+### Bug Fixes
+
+* **nav:** bottom-nav com 6 itens cabe em 390px ([64fd092](https://github.com/yukas-br/yukas-desu/commit/64fd092ad4dd508611ea0713991a280fd0b101da))
+
+
+### Features
+
+* **nav:** bottom-nav com aria-current, icon-btn e flag-btn ([de0649e](https://github.com/yukas-br/yukas-desu/commit/de0649ee9d49e300e6b7962837b64b17b2fb9623))
+
 # [0.1.0](https://github.com/yukas-br/yukas-ds/compare/v0.0.4...v0.1.0) (2026-12-21)
 
 

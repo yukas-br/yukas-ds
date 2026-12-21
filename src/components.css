@@ -141,3 +141,4 @@ section[id]{scroll-margin-top:96px}
 .ak-icon-btn{min-width:var(--touch-target);height:44px;padding-inline:var(--space-3);
   display:inline-flex;align-items:center;justify-content:center;flex:none;white-space:nowrap}
 .ak-flag-btn{font-size:1.15rem;line-height:1}
+.ak-bottom-nav a{min-width:0;padding-inline:2px;font-size:.62rem;overflow:hidden;text-overflow:ellipsis}

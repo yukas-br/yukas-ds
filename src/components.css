@@ -133,3 +133,11 @@ section[id]{scroll-margin-top:96px}
 [data-theme="dark"] .ak-icon-sun{display:none}
 [data-theme="dark"] .ak-icon-moon{display:inline-flex}
 #themeBtn svg{display:block}
+
+/* Navegação mobile completa (padrão YuKAS): bottom-nav com estado
+   ativo via aria-current, botões de ícone compactos e bandeira de
+   idioma — header nunca quebra/wrapa no celular. */
+.ak-bottom-nav a[aria-current="page"]{color:var(--on-primary);background:var(--primary)}
+.ak-icon-btn{min-width:var(--touch-target);height:44px;padding-inline:var(--space-3);
+  display:inline-flex;align-items:center;justify-content:center;flex:none;white-space:nowrap}
+.ak-flag-btn{font-size:1.15rem;line-height:1}

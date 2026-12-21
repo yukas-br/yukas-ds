@@ -29,6 +29,8 @@ A paisagem de Okinawa em cores:
 - **Aqua Splash** — a água
 - **Bengara** — o vermelho do Castelo de Shuri
 
+Logo principal: o **selo YuKAS** — nuvem sobre ondas em vermelho Bengara (`assets/logo.svg`, favicon em `assets/favicon.svg`). O Shisa segue como mascote.
+
 Estilo **Ryukyu/Bingata orgânico**: textura de papel washi, formas orgânicas, sombra quente e costura tracejada. Nada de Material.
 
 ## Princípios

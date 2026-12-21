@@ -1,3 +1,10 @@
+# [0.1.0](https://github.com/yukas-br/yukas-ds/compare/v0.0.4...v0.1.0) (2026-12-21)
+
+
+### Features
+
+* **package:** renomeia pacote para @yukas/desu ([e24abce](https://github.com/yukas-br/yukas-ds/commit/e24abce4210ac79c27566f30b80685e7c8b3f8e9))
+
 ## [0.0.4](https://github.com/KsAkira10/yukas-ds/compare/v0.0.3...v0.0.4) (2026-12-18)
 
 
